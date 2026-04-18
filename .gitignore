@@ -1,0 +1,7 @@
+/target
+/target/*
+/cache
+*.vsix
+*.log
+.env
+.DS_Store
